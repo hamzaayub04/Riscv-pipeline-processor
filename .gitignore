@@ -1,0 +1,39 @@
+# ModelSim / QuestaSim files
+transcript
+vsim.wlf
+*.wlf
+*.log
+*.jou
+*.pb
+*.vstf
+
+# Simulation directories
+work/
+modelsim.ini
+
+# Waveform files
+*.vcd
+*.wlf
+*.vpd
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Build folders
+simulation/logs/
+simulation/waveforms/
+
+# Memory initialization absolute paths
+*.txt
+*.mem
+*.hex
